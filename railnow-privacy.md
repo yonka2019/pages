@@ -35,4 +35,4 @@ Uninstall the app, or clear its data in Android Settings.
 Changes are posted on this page with a new effective date.
 
 ## 11. Contact
-yonka2003@gmail.com
+sudox.dev6@gmail.com

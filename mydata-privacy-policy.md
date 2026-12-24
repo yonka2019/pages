@@ -35,4 +35,4 @@ The app is not directed at children and collects no data from anyone.
 Changes are posted on this page with a new effective date.
 
 ## Contact
-yonka2003@gmail.com
+sudox.dev6@gmail.com

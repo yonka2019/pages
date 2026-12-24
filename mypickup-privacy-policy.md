@@ -70,4 +70,4 @@ If this policy changes, the new version will be posted on this page with a new e
 
 ## Contact
 
-yonka2003@gmail.com
+sudox.dev6@gmail.com

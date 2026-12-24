@@ -56,4 +56,4 @@ Changes to this policy are published on this page, with the date above updated.
 
 ## Contact
 
-yonka2003@gmail.com
+sudox.dev6@gmail.com

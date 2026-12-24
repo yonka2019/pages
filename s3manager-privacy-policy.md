@@ -46,4 +46,4 @@ The app allows `http://` endpoints for servers on a local network and warns when
 
 ## Contact
 
-yonka2003@gmail.com
+sudox.dev6@gmail.com
