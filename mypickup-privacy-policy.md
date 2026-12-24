@@ -1,11 +1,11 @@
 # Privacy Policy — MyPickup
 
-**Effective 18 September 2026**
+**Effective 24 December 2026**
 
-MyPickup (`com.yapps.mypickup`) is an Android app by y-apps that watches incoming SMS for
+MyPickup (`com.sudox.mypickup`) is an Android app by sudox that watches incoming SMS for
 package-pickup messages and lists your waiting parcels.
 
-**We collect nothing.** There is no account, no sign-in, no analytics, no advertising, no crash
+**We receive nothing.** There is no account, no sign-in, no analytics, no advertising, no crash
 reporting, and no server belonging to us. Your messages are read and matched on your phone.
 
 ## What the app reads
@@ -62,7 +62,7 @@ are concerned.
 
 ## Children
 
-MyPickup is not directed at children and collects no data from anyone.
+MyPickup is not directed at children and we receive no data from anyone.
 
 ## Changes
 
