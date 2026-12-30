@@ -2,7 +2,7 @@
 
 **Effective date:** 24 December 2026
 
-This policy explains how RailNOW ("the app", package `com.sudox.railnow`, by sudox) handles your data.
+This policy explains how RailNOW ("the app", packages `com.sudox.railnowp` and `com.sudox.railnow`, by sudox) handles your data.
 
 ## 1. Data we collect
 None. The app does not collect, sell or share any personal or device data. It has no account, ads or analytics.

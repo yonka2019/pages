@@ -1,9 +1,9 @@
 # Privacy Policy — MyPickup
 
-**Effective 24 December 2026**
+**Effective 30 December 2026**
 
-MyPickup (`com.sudox.mypickup`) is an Android app by sudox that watches incoming SMS for
-package-pickup messages and lists your waiting parcels.
+MyPickup (`com.sudox.mypickup`) is an Android app by sudox that lists your waiting parcels from
+the package-pickup messages you share or paste into it.
 
 **We receive nothing.** There is no account, no sign-in, no analytics, no advertising, no crash
 reporting, and no server belonging to us. Your messages are read and matched on your phone.
@@ -12,17 +12,15 @@ reporting, and no server belonging to us. Your messages are read and matched on 
 
 | Data | Why | Where it goes |
 |---|---|---|
-| SMS messages in your inbox | To find pickup notices and pull out the tracking number, code and pickup point | Stays on your device |
+| Messages you share or paste into the app | To pull out the tracking number, code and pickup point | Stays on your device |
 | Pickup details extracted from them | To show your parcel list, notifications and home-screen widget | Stays on your device |
 | Your supplier rules and app settings | To know which messages are pickups | Stays on your device |
 | A Todoist API token, only if you enter one | To create tasks in **your** Todoist account | Stays on your device; used only to call Todoist |
 
-SMS access is **optional**. "Monitor SMS" is off when you install the app, and the SMS permission
-is requested only if you switch it on. With it off, the app never reads your inbox — you paste a
-message in by hand and it works exactly the same.
+The app has no SMS permission and cannot read your inbox. It sees only the messages
+you share or paste. A message that matches none of your rules is not saved.
 
-The app never reads messages that do not match one of your rules, and it does not read call logs,
-contacts, photos, location, or any identifier about you or your device.
+The app does not read call logs, contacts, photos, location, or any identifier about you or your device.
 
 ## The only data that leaves your phone
 
