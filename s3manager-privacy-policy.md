@@ -2,7 +2,7 @@
 
 **App:** S3 Manager (`com.sudox.s3manager`)
 **Developer:** sudox
-**Last updated:** 24 December 2026
+**Last updated:** 31 December 2026
 
 S3 Manager collects no data.
 
@@ -26,7 +26,7 @@ The app talks only to the storage servers you add as connections. It has no anal
 ## Files you create
 
 - Downloads are saved to `Downloads/S3 Manager` on your device.
-- An exported connections file contains your secret keys. With a password it is encrypted (AES-256). Without one it is plain text: anyone who gets the file gets the keys. Keeping it safe is up to you.
+- An exported connections file contains your secret keys. It is plain text: anyone who gets the file gets the keys. Keeping it safe is up to you.
 - A share link lets anyone who has it download that file until it expires.
 
 ## Permissions
